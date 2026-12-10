@@ -176,6 +176,15 @@ Right now: agents that call real tools, RAG over actual documents, and whatever 
 
 <table>
   <tr>
+    <td align="center" colspan="2">
+      <img src="certs/hugging-face-agents-course.webp" alt="Certificate of Excellence for completing the Hugging Face Agents Course" width="520" />
+      <br/>
+      <strong>Hugging Face Agents Course</strong>
+      <br/>
+      <sub>Certificate of Excellence · Hugging Face · Dec 2026</sub>
+    </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
             <img src="certs/python.png" alt="Python Certification Course certificate" width="300" />
       <br/>
@@ -232,15 +241,22 @@ Right now: agents that call real tools, RAG over actual documents, and whatever 
       <sub>Programming Hub · Dec 2025</sub>
     </td>
     <td align="center" width="50%">
+            <a href="https://freeacademy.ai/verify/FA-2026-AAPL-W94KA2"><img src="certs/agentic-ai-with-python.png" alt="Agentic AI with Python, LangChain and LangGraph certificate of completion" width="300" /></a>
+      <br/>
+      <strong>Agentic AI with Python</strong>
+      <br/>
+      <sub>LangChain and LangGraph · FreeAcademy.ai · Dec 2026</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
             <a href="https://cdn-uploads.huggingface.co/production/uploads/noauth/YjVS6Rl33NAi-f_JACPHL.webp"><img src="certs/hugging-face-agents-unit-1.webp" alt="Fundamentals of Agents, Hugging Face Agents Course certificate" width="300" /></a>
       <br/>
       <strong>Fundamentals of Agents</strong>
       <br/>
       <sub>Hugging Face · Unit 1 · Dec 2026</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2">
+    <td align="center" width="50%">
       <a href="certs/Rexkelly_Muhoro_Njoroge_CV_Final.pdf"><img src="https://img.shields.io/badge/Download_CV-PDF-e01f26?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download my CV" width="300" /></a>
       <br/>
       <strong>Curriculum Vitae</strong>
