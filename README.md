@@ -16,7 +16,7 @@
 <!-- Technology Icon Strip -->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,postgres,redis,qdrant,docker,linux,arch,neovim,git,github,bash" alt="Tech Stack Icons" />
+    <img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,postgres,redis,qdrant,supabase,vercel,cloudflare,docker,linux,arch,neovim,git,github,bash" alt="Tech Stack Icons" />
   </a>
 </p>
 
@@ -89,6 +89,17 @@ FastAPI webhook ──► agent decides the next step
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/LangGraph-FF4F00?style=for-the-badge&logo=diagram-next&logoColor=white" alt="LangGraph" />
   <img src="https://img.shields.io/badge/MCP-7C3AED?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP" />
+</p>
+
+#### Platforms, Integrations & Infrastructure
+<p>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Composio-171717?style=for-the-badge&logoColor=white" alt="Composio" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
 </p>
 
 ---
