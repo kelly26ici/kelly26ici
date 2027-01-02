@@ -169,19 +169,19 @@ Right now: agents that call real tools, RAG over actual documents, and whatever 
 
 ### Certificates
 
-#### <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=4649197D449E80322331DC7AA017F074B16BB1676D57CBF5346EE53647F53B3E">Oracle Certified: Agentic AI Certified Foundations Associate</a>
+#### <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=4649197D449E80322331DC7AA017F074B16BB1676D57CBF5346EE53647F53B3E">Oracle Agentic AI Certified Foundations Associate</a>
 
 <div align="center">
 
 <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=4649197D449E80322331DC7AA017F074B16BB1676D57CBF5346EE53647F53B3E">
-  <img src="https://img.shields.io/badge/ORACLE-Certified%20Associate-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle Certified Associate" />
+  <img src="certs/oracle-agentic-ai-certified-foundations-associate.jpg" alt="Oracle Agentic AI Certified Foundations Associate certificate" width="520" />
 </a>
 
 **Rexkelly Muhoro Njoroge**  
 Issued: January 1, 2027 · Valid through: January 1, 2029  
 Credential ID: `334813042AAI26OFA`
 
-[Verify certificate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=4649197D449E80322331DC7AA017F074B16BB1676D57CBF5346EE53647F53B3E) · [Oracle certification achievements](https://catalog-education.oracle.com/apex/r/certview/achievements/home?id=9633CADD68AFD23EB4CC921E83665285)
+[View Oracle certificate and verify credential](https://catalog-education.oracle.com/pls/certview/sharebadge?id=4649197D449E80322331DC7AA017F074B16BB1676D57CBF5346EE53647F53B3E) · [Oracle certification achievements](https://catalog-education.oracle.com/apex/r/certview/achievements/home?id=9633CADD68AFD23EB4CC921E83665285)
 
 </div>
 
